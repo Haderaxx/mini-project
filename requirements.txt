@@ -1,0 +1,3 @@
+# Week 4 Core Dependencies for Face Recognition Attendance System
+opencv-python>=4.8.0
+numpy>=1.24.0
